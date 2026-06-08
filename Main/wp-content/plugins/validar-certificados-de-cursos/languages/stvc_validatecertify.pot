@@ -1,0 +1,359 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-05-27 11:28-0500\n"
+"PO-Revision-Date: 2024-05-27 11:40-0500\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Eazy Po 1.0.0.0\n"
+
+#: ValidateCertify-Free.php:61
+msgid ""
+"With ValidateCertify Free, you can guarantee the authenticity and veracity "
+"of the certificates issued, providing confidence to your students and those "
+"who validate them. Simplify the verification process and improve the "
+"experience of your users with ValidateCertify. Load your certificate base "
+"and validate them with the code from your website."
+msgstr ""
+"With ValidateCertify Free, you can guarantee the authenticity and veracity "
+"of the certificates issued, providing confidence to your students and those "
+"who validate them. Simplify the verification process and improve the "
+"experience of your users with ValidateCertify. Load your certificate base "
+"and validate them with the code from your website."
+
+#: admin/partials/class-stvc-admin-dashboard.php:17
+msgid "ValidateCertify Free"
+msgstr "ValidateCertify Free"
+
+#: admin/partials/class-stvc-admin-dashboard.php:30
+msgid "Access your tools"
+msgstr "Access your tools"
+
+#: admin/partials/class-stvc-admin-dashboard.php:33
+msgid "Add a certificate."
+msgstr "Add a certificate."
+
+#: admin/partials/class-stvc-admin-dashboard.php:34
+#: includes/class-stvc-menu.php:79 includes/class-stvc-notification.php:21
+msgid "Add Certificate"
+msgstr "Add Certificate"
+
+#: admin/partials/class-stvc-admin-dashboard.php:37
+msgid "Review ShortCorde."
+msgstr "Review ShortCorde."
+
+#: admin/partials/class-stvc-admin-dashboard.php:38
+#: admin/partials/class-stvc-admin-display.php:24
+#: includes/class-stvc-menu.php:45 includes/class-stvc-menu.php:46
+#: includes/class-stvc-menu.php:457 includes/class-stvc-menu.php:461
+msgid "Tools"
+msgstr "Tools"
+
+#: admin/partials/class-stvc-admin-display.php:11
+msgid "Documentation"
+msgstr "Documentation"
+
+#: admin/partials/class-stvc-admin-display.php:12
+msgid "Rate the plugin ★★★★★"
+msgstr "Rate the plugin ★★★★★"
+
+#: admin/partials/class-stvc-admin-display.php:49
+msgid "Have you enjoyed ValidateCertify? Please leave us a review "
+msgstr "Have you enjoyed ValidateCertify? Please leave us a review "
+
+#: admin/partials/class-stvc-admin-display.php:51
+msgid "We really appreciate your support!"
+msgstr "We really appreciate your support!"
+
+#: admin/partials/class-stvc-admin-display.php:62
+msgid "Version"
+msgstr "Version"
+
+#: admin/partials/class-stvc-admin-display.php:62
+msgid "Version ValidateCertify Free"
+msgstr "Version ValidateCertify Free"
+
+#: admin/partials/class-stvc-shortcode.php:29 includes/class-stvc-menu.php:308
+#: includes/class-stvc-menu.php:329 includes/class-stvc-menu.php:407
+#: includes/class-stvc-menu.php:445
+msgid "Code:"
+msgstr "Code:"
+
+#: admin/partials/class-stvc-shortcode.php:30 includes/class-stvc-menu.php:275
+#: includes/class-stvc-menu.php:403
+msgid "Name:"
+msgstr "Name:"
+
+#: admin/partials/class-stvc-shortcode.php:31 includes/class-stvc-menu.php:279
+#: includes/class-stvc-menu.php:404
+msgid "Last Name:"
+msgstr "Last Name:"
+
+#: admin/partials/class-stvc-shortcode.php:32 includes/class-stvc-menu.php:283
+#: includes/class-stvc-menu.php:405
+msgid "Course:"
+msgstr "Course:"
+
+#: admin/partials/class-stvc-shortcode.php:33
+msgid "Date of issue:"
+msgstr "Date of issue:"
+
+#: admin/partials/class-stvc-shortcode.php:36
+msgid "You want to perform another search"
+msgstr "You want to perform another search"
+
+#: admin/partials/class-stvc-shortcode.php:41
+msgid "Please enter a Valid Certificate Code"
+msgstr "Please enter a Valid Certificate Code"
+
+#: admin/partials/class-stvc-shortcode.php:48 includes/class-stvc-menu.php:88
+#: includes/class-stvc-menu.php:309 includes/class-stvc-menu.php:330
+#: includes/class-stvc-menu.php:446
+msgid "Enter the code here"
+msgstr "Enter the code here"
+
+#: admin/partials/class-stvc-shortcode.php:49
+msgid "Consult"
+msgstr "Consult"
+
+#: includes/class-stvc-menu.php:11 includes/class-stvc-menu.php:12
+msgid "ValidateCertify"
+msgstr "ValidateCertify"
+
+#: includes/class-stvc-menu.php:21 includes/class-stvc-menu.php:22
+#: includes/class-stvc-menu.php:184 includes/class-stvc-menu.php:188
+msgid "Add New Certificate"
+msgstr "Add New Certificate"
+
+#: includes/class-stvc-menu.php:29 includes/class-stvc-menu.php:30
+msgid "Edit Certificate"
+msgstr "Edit Certificate"
+
+#: includes/class-stvc-menu.php:37 includes/class-stvc-menu.php:38
+msgid "Delete Certificate"
+msgstr "Delete Certificate"
+
+#: includes/class-stvc-menu.php:75
+msgid "Certificates Issued"
+msgstr "Certificates Issued"
+
+#: includes/class-stvc-menu.php:78
+msgid "Certificate Base"
+msgstr "Certificate Base"
+
+#: includes/class-stvc-menu.php:87
+msgid "Search by Code:"
+msgstr "Search by Code:"
+
+#: includes/class-stvc-menu.php:89
+msgid "Search"
+msgstr "Search"
+
+#: includes/class-stvc-menu.php:94
+msgid "Show groups of:"
+msgstr "Show groups of:"
+
+#: includes/class-stvc-menu.php:103 includes/class-stvc-menu.php:202
+msgid "Name"
+msgstr "Name"
+
+#: includes/class-stvc-menu.php:104 includes/class-stvc-menu.php:208
+msgid "Last Name"
+msgstr "Last Name"
+
+#: includes/class-stvc-menu.php:105 includes/class-stvc-menu.php:214
+msgid "Course"
+msgstr "Course"
+
+#: includes/class-stvc-menu.php:106 includes/class-stvc-menu.php:220
+msgid "Date"
+msgstr "Date"
+
+#: includes/class-stvc-menu.php:107 includes/class-stvc-menu.php:196
+msgid "Code"
+msgstr "Code"
+
+#: includes/class-stvc-menu.php:129
+#, php-format
+msgid "%02s certificates"
+msgstr "%02s certificates"
+
+#: includes/class-stvc-menu.php:138
+#, php-format
+msgid "Page 0%s de 0%s"
+msgstr "Page 0%s de 0%s"
+
+#: includes/class-stvc-menu.php:158
+msgid "Acceso denegado"
+msgstr "Acceso denegado"
+
+#: includes/class-stvc-menu.php:180
+msgid "The certificate has been saved correctly."
+msgstr "The certificate has been saved correctly."
+
+#: includes/class-stvc-menu.php:190
+msgid "Add a new record to the certificate database"
+msgstr "Add a new record to the certificate database"
+
+#: includes/class-stvc-menu.php:225
+msgid "Save Certificate"
+msgstr "Save Certificate"
+
+#: includes/class-stvc-menu.php:256
+msgid "Certificate modified successfully!"
+msgstr "Certificate modified successfully!"
+
+#: includes/class-stvc-menu.php:262 includes/class-stvc-menu.php:266
+#: includes/class-stvc-menu.php:297 includes/class-stvc-menu.php:301
+#: includes/class-stvc-menu.php:318 includes/class-stvc-menu.php:322
+msgid "Edit Certificates"
+msgstr "Edit Certificates"
+
+#: includes/class-stvc-menu.php:268
+msgid ""
+"Update your certificate data, remember that once done, previous data will be "
+"lost."
+msgstr ""
+"Update your certificate data, remember that once done, previous data will be "
+"lost."
+
+#: includes/class-stvc-menu.php:287 includes/class-stvc-menu.php:406
+msgid "Date:"
+msgstr "Date:"
+
+#: includes/class-stvc-menu.php:290
+msgid "Update certificate"
+msgstr "Update certificate"
+
+#: includes/class-stvc-menu.php:291 includes/class-stvc-menu.php:412
+msgid "Cancel"
+msgstr "Cancel"
+
+#: includes/class-stvc-menu.php:303
+msgid "The certificate is not valid. Please enter a "
+msgstr "The certificate is not valid. Please enter a "
+
+#: includes/class-stvc-menu.php:303
+msgid "Valid Certificate Code "
+msgstr "Valid Certificate Code "
+
+#: includes/class-stvc-menu.php:303
+msgid "to modify names, surnames, courses and/or issue date."
+msgstr "to modify names, surnames, courses and/or issue date."
+
+#: includes/class-stvc-menu.php:311 includes/class-stvc-menu.php:332
+msgid "Search certificate"
+msgstr "Search certificate"
+
+#: includes/class-stvc-menu.php:324
+msgid ""
+"Enter the Certificate code to modify, to update the names, surnames, courses "
+"and/or date of issue."
+msgstr ""
+"Enter the Certificate code to modify, to update the names, surnames, courses "
+"and/or date of issue."
+
+#: includes/class-stvc-menu.php:342
+msgid "Access denied"
+msgstr "Access denied"
+
+#: includes/class-stvc-menu.php:358 includes/class-stvc-menu.php:362
+#: includes/class-stvc-menu.php:372 includes/class-stvc-menu.php:376
+#: includes/class-stvc-menu.php:395 includes/class-stvc-menu.php:399
+#: includes/class-stvc-menu.php:411 includes/class-stvc-menu.php:420
+#: includes/class-stvc-menu.php:424 includes/class-stvc-menu.php:434
+#: includes/class-stvc-menu.php:438
+msgid "Delete Certificates"
+msgstr "Delete Certificates"
+
+#: includes/class-stvc-menu.php:364
+msgid "The certificate was removed from the database."
+msgstr "The certificate was removed from the database."
+
+#: includes/class-stvc-menu.php:366
+msgid "Return"
+msgstr "Return"
+
+#: includes/class-stvc-menu.php:378
+msgid "Could not delete certificate, an error occurred."
+msgstr "Could not delete certificate, an error occurred."
+
+#: includes/class-stvc-menu.php:381 includes/class-stvc-menu.php:427
+msgid "Search again"
+msgstr "Search again"
+
+#: includes/class-stvc-menu.php:401
+msgid "Are you sure you want to delete the following certificate?"
+msgstr "Are you sure you want to delete the following certificate?"
+
+#: includes/class-stvc-menu.php:426
+msgid "No certificate was found with that code, please enter a valid code."
+msgstr "No certificate was found with that code, please enter a valid code."
+
+#: includes/class-stvc-menu.php:440
+msgid ""
+"Enter the Certificate code to delete, once deleted it cannot be recovered."
+msgstr ""
+"Enter the Certificate code to delete, once deleted it cannot be recovered."
+
+#: includes/class-stvc-menu.php:448
+msgid "Search Certificates"
+msgstr "Search Certificates"
+
+#: includes/class-stvc-menu.php:463
+msgid "ShortCode ValidateCertify"
+msgstr "ShortCode ValidateCertify"
+
+#: includes/class-stvc-menu.php:464
+msgid ""
+"Add the shortcode on the page where the certificates will be validated, the "
+"search will be by code."
+msgstr ""
+"Add the shortcode on the page where the certificates will be validated, the "
+"search will be by code."
+
+#: includes/class-stvc-menu.php:475
+msgid "Copy Shortcode"
+msgstr "Copy Shortcode"
+
+#: includes/class-stvc-menu.php:484
+msgid "Shortcode copied to clipboard"
+msgstr "Shortcode copied to clipboard"
+
+#: includes/class-stvc-notification.php:18
+msgid "Thank you for installing ValidateCertify Free!"
+msgstr "Thank you for installing ValidateCertify Free!"
+
+#: includes/class-stvc-notification.php:19
+msgid ""
+"The new version loaded with internal improvements, a better visual "
+"appearance, we include the languages English (United States), Spanish and "
+"Portuguese. We would like to know your opinion about the improvements we "
+"made just for you. Help us better serve you and others by simply leaving a "
+"review."
+msgstr ""
+"The new version loaded with internal improvements, a better visual "
+"appearance, we include the languages English (United States), Spanish and "
+"Portuguese. We would like to know your opinion about the improvements we "
+"made just for you. Help us better serve you and others by simply leaving a "
+"review."
+
+#: includes/class-stvc-notification.php:22
+msgid "Maybe later"
+msgstr "Maybe later"
+
+#: includes/class-stvc-notification.php:23
+msgid "Leave a review"
+msgstr "Leave a review"

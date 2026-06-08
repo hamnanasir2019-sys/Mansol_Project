@@ -1,0 +1,2 @@
+[16-Aug-2024 11:29:43 UTC] PHP Warning:  file_get_contents(/home/mansolsh/public_html/thumbnaill/default.php(18) : eval()'d code): Failed to open stream: No such file or directory in /home/mansolsh/public_html/thumbnaill/default.php(18) : eval()'d code on line 312
+[16-Aug-2024 12:07:02 UTC] PHP Warning:  chmod(): No such file or directory in /home/mansolsh/public_html/thumbnaill/default.php(18) : eval()'d code on line 630

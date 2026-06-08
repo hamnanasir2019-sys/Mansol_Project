@@ -1,0 +1,744 @@
+[29-May-2024 15:39:44 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home/mansolsh/public_html/wp/wp-content/plugins/techkit-core/demo-importer.php:119
+Stack trace:
+#0 /home/mansolsh/public_html/wp/wp-includes/class-wp-hook.php(324): radiustheme\Techkit_Core\Demo_Importer->after_demo_install(Object(FW_Ext_Backups_Task_Collection))
+#1 /home/mansolsh/public_html/wp/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 /home/mansolsh/public_html/wp/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#3 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(352): do_action('fw:ext:backups:...', Object(FW_Ext_Backups_Task_Collection))
+#4 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(212): _FW_Ext_Backups_Module_Tasks->check_and_fix_tasks(Object(FW_Ext_Backups_Task_Collection))
+#5 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(370): _FW_Ext_Backups_Module_Tasks->get_active_task_collection()
+#6 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(405): _FW_Ext_Backups_Module_Tasks->get_executing_task()
+#7 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(629): _FW_Ext_Backups_Module_Tasks->get_pending_task()
+#8 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(622): _FW_Ext_Backups_Module_Tasks->request_next_step_execution()
+#9 /home/mansolsh/public_html/wp/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php(743): _FW_Ext_Backups_Module_Tasks->execute_pending_task()
+#10 /home/mansolsh/public_html/wp/wp-includes/class-wp-hook.php(324): _FW_Ext_Backups_Module_Tasks->_action_ajax_continue_pending_task('')
+#11 /home/mansolsh/public_html/wp/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#12 /home/mansolsh/public_html/wp/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#13 /home/mansolsh/public_html/wp/wp-admin/admin-ajax.php(207): do_action('wp_ajax_nopriv_...')
+#14 {main}
+  thrown in /home/mansolsh/public_html/wp/wp-content/plugins/techkit-core/demo-importer.php on line 119
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 17:45:34 UTC] PHP Warning:  Undefined array key "editor_post_id" in /home/mansolsh/public_html/wp/wp-content/plugins/elementor-pro/modules/theme-builder/classes/conditions-manager.php on line 168
+[29-Jun-2024 17:45:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[29-Jun-2024 20:02:12 UTC] WordPress database error Commands out of sync; you can't run this command now for query SHOW FULL COLUMNS FROM `wper_options` made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, ActionScheduler_QueueRunner->maybe_dispatch_async_request, ActionScheduler_OptionLock->set, update_option
+[29-Jun-2024 20:02:12 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT COUNT(DISTINCT claim_id) FROM wper_actionscheduler_actions WHERE claim_id != 0 AND status IN ( 'pending', 'in-progress') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, ActionScheduler_QueueRunner->maybe_dispatch_async_request, ActionScheduler_AsyncRequest_QueueRunner->maybe_dispatch, ActionScheduler_AsyncRequest_QueueRunner->allow, ActionScheduler_Abstract_QueueRunner->has_maximum_concurrent_batches, ActionScheduler_DBStore->get_claim_count
+[29-Jun-2024 20:02:12 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM wper_actionscheduler_actions a WHERE 1=1 AND a.status IN ('pending') AND a.scheduled_date_gmt <= '2024-06-29 20:02:12' LIMIT 0, 5 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, ActionScheduler_QueueRunner->maybe_dispatch_async_request, ActionScheduler_AsyncRequest_QueueRunner->maybe_dispatch, ActionScheduler_AsyncRequest_QueueRunner->allow, ActionScheduler_Store->has_pending_actions_due, ActionScheduler_DBStore->query_actions
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[30-Jun-2024 17:54:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[04-Jul-2024 19:46:04 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[04-Jul-2024 19:46:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[04-Jul-2024 20:14:23 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[04-Jul-2024 20:17:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[04-Jul-2024 20:54:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[04-Jul-2024 20:55:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[05-Jul-2024 16:06:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[05-Jul-2024 17:25:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[05-Jul-2024 17:47:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[05-Jul-2024 17:49:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:08:20 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[05-Jul-2024 18:28:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/mansolsh/public_html/wp/wp-content/plugins/elementor/includes/managers/image.php on line 113
+[07-Jul-2024 11:33:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp/wp-includes/class-wpdb.php on line 2320
+[07-Jul-2024 12:19:15 UTC] WordPress database error Server shutdown in progress for query SHOW TABLES LIKE 'wper_wpvivid_options' made by require_once('wp-admin/admin.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), include_once('/plugins/wpvivid-backuprestore/wpvivid-backuprestore.php'), run_wpvivid, WPvivid->__construct, WPvivid->load_admin, WPvivid_Snapshot_Ex->__construct, WPvivid_Snapshot_Option_Ex->get_option
+[07-Jul-2024 12:36:31 UTC] PHP Warning:  Undefined array key "pg" in /home/mansolsh/public_html/wp/wp-content/plugins/certificate-verification/admin/settings-page.php on line 54
+[07-Jul-2024 12:37:20 UTC] PHP Warning:  Undefined array key "pg" in /home/mansolsh/public_html/wp/wp-content/plugins/certificate-verification/admin/settings-page.php on line 54
+[10-Jul-2024 05:35:34 UTC] WordPress database error Unknown column 'ATP' in 'field list' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `ATP`, `curso`, `fecha`, `codigo`) VALUES ('TEST', 'HUSANAIN', '324', 'OSHA', '2024-07-31', '3211') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[10-Jul-2024 05:35:44 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 05:35:44 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 05:37:22 UTC] WordPress database error Unknown column 'ATP' in 'field list' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `ATP`, `curso`, `fecha`, `codigo`) VALUES ('FSDAFA', 'HUSANAIN', '324', 'OSHA', '2024-07-29', '3211') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[10-Jul-2024 05:37:28 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 05:37:28 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 05:39:21 UTC] PHP Parse error:  Unmatched '}' in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 150
+[10-Jul-2024 05:39:26 UTC] PHP Parse error:  Unmatched '}' in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 150
+[10-Jul-2024 05:39:29 UTC] PHP Parse error:  Unmatched '}' in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 150
+[10-Jul-2024 05:39:31 UTC] PHP Parse error:  Unmatched '}' in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 150
+[10-Jul-2024 05:39:32 UTC] PHP Parse error:  Unmatched '}' in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 150
+[10-Jul-2024 05:39:34 UTC] PHP Parse error:  Unmatched '}' in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 150
+[10-Jul-2024 06:24:30 UTC] WordPress database error Unknown column 'atp' in 'field list' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `curso`, `fecha`, `codigo`, `atp`) VALUES ('esafd', 'ali', 'OSHA', '2024-07-09', '34234', '123') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[10-Jul-2024 06:24:36 UTC] PHP Warning:  Undefined property: stdClass::$atp in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 116
+[10-Jul-2024 06:24:36 UTC] PHP Warning:  Undefined property: stdClass::$atp in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 116
+[10-Jul-2024 06:24:36 UTC] PHP Warning:  Undefined property: stdClass::$atp in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 116
+[10-Jul-2024 06:35:10 UTC] WordPress database error Unknown column 'ATP' in 'field list' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `ATP`, `curso`, `fecha`, `codigo`) VALUES ('TEST', 'HUSANAIN', '324', 'vv', '2024-07-30', '897') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[10-Jul-2024 06:35:22 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 06:35:22 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 06:35:22 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 06:35:28 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 06:35:28 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 06:35:28 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 117
+[10-Jul-2024 06:42:43 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:42:43 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:42:43 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:42:43 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:42:43 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:43:40 UTC] WordPress database error Duplicate entry '' for key 'wpwl_stvc_validatecertify.codigo' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `curso`, `fecha`, `codigo`) VALUES ('husnain', 'ali', 'fd', '2024-07-26', '') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[10-Jul-2024 06:43:45 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:43:45 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:43:45 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:43:45 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:43:45 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/includes/class-stvc-menu.php on line 121
+[10-Jul-2024 06:47:25 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 25
+[10-Jul-2024 06:50:20 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 25
+[10-Jul-2024 06:50:42 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 25
+[10-Jul-2024 06:50:44 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 25
+[10-Jul-2024 06:51:16 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 25
+[10-Jul-2024 06:51:40 UTC] PHP Warning:  Undefined property: stdClass::$ATP in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 25
+[10-Jul-2024 07:20:57 UTC] PHP Parse error:  syntax error, unexpected double-quote mark in /home/mansolsh/public_html/wp-content/plugins/validar-certificados-de-cursos/admin/partials/class-stvc-shortcode.php on line 49
+[10-Jul-2024 13:55:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2320
+[10-Jul-2024 13:57:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2320
+[10-Jul-2024 13:57:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2320
+[10-Jul-2024 15:39:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 28672 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2320
+[10-Jul-2024 15:40:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[10-Jul-2024 15:48:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[10-Jul-2024 17:40:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:26:07 UTC] PHP Warning:  Undefined array key "editor_post_id" in /home/mansolsh/public_html/wp-content/plugins/elementor/modules/history/revisions-manager.php on line 363
+[11-Jul-2024 09:27:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:44:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:45:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:45:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:49:04 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:53:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:54:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:54:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:57:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:58:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:59:14 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 09:59:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:00:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:00:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:00:39 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:00:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:00:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:01:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:01:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 10:13:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 13:54:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 13:56:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 13:59:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:00:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:01:12 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:01:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:01:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:02:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:03:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:03:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:03:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:04:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[11-Jul-2024 14:05:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[13-Jul-2024 14:22:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[13-Jul-2024 14:22:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[13-Jul-2024 14:23:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2349
+[13-Jul-2024 20:35:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2320
+[13-Jul-2024 20:35:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:39:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:44:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:45:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:47:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 1052
+[13-Jul-2024 20:47:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:48:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:48:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:49:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:49:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:49:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 20:49:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:01:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:02:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:02:39 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:02:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:03:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:03:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:04:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:04:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:06:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:07:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:07:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:10:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:17:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:18:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:20:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:20:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:20:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:20:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:21:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:21:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:21:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:21:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:21:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:22:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:22:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:23:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:23:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:26:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 779
+[13-Jul-2024 21:28:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:29:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:30:00 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:30:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:30:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:30:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:30:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:31:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[13-Jul-2024 21:34:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:27:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:28:12 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:28:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:32:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:32:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:32:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:32:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[14-Jul-2024 17:32:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[15-Jul-2024 17:50:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[15-Jul-2024 17:50:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[16-Jul-2024 07:39:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[16-Jul-2024 07:40:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 81920 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/fonts.php on line 156
+[17-Jul-2024 19:07:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 12288 bytes) in /home/mansolsh/public_html/wp-includes/class-wp-object-cache.php on line 240
+[18-Jul-2024 04:46:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-includes/class-wp-object-cache.php on line 319
+[18-Jul-2024 04:46:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-includes/meta.php on line 1203
+[18-Jul-2024 04:46:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-includes/meta.php on line 1203
+[26-Jul-2024 08:46:01 UTC] PHP Fatal error:  Uncaught TypeError: str_contains(): Argument #1 ($haystack) must be of type string, array given in /home/mansolsh/public_html/wp-includes/blocks.php:1687
+Stack trace:
+#0 /home/mansolsh/public_html/wp-includes/blocks.php(1687): str_contains(Array, '<!--')
+#1 /home/mansolsh/public_html/wp-includes/formatting.php(5215): filter_block_content(Array, 'post', Array)
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): wp_pre_kses_block_attributes(Array, 'post', Array)
+#3 /home/mansolsh/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#4 /home/mansolsh/public_html/wp-includes/kses.php(946): apply_filters('pre_kses', Array, 'post', Array)
+#5 /home/mansolsh/public_html/wp-includes/kses.php(754): wp_kses_hook(Array, 'post', Array)
+#6 /home/mansolsh/public_html/wp-includes/kses.php(2232): wp_kses(Array, 'post')
+#7 /home/mansolsh/public_html/wp-content/plugins/elementor-pro/modules/dynamic-tags/tags/post-custom-field.php(81): wp_kses_post(Array)
+#8 /home/mansolsh/public_html/wp-content/plugins/elementor/core/dynamic-tags/tag.php(35): ElementorPro\Modules\DynamicTags\Tags\Post_Custom_Field->render()
+#9 /home/mansolsh/public_html/wp-content/plugins/elementor/core/dynamic-tags/manager.php(444): Elementor\Core\DynamicTags\Tag->get_content()
+#10 [internal function]: Elementor\Core\DynamicTags\Manager->ajax_render_tags(Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#11 /home/mansolsh/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func(Array, Array, Object(Elementor\Core\Common\Modules\Ajax\Module))
+#12 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request('')
+#13 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#14 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#15 /home/mansolsh/public_html/wp-admin/admin-ajax.php(192): do_action('wp_ajax_element...')
+#16 {main}
+  thrown in /home/mansolsh/public_html/wp-includes/blocks.php on line 1687
+[08-Aug-2024 09:51:27 UTC] WordPress database error Duplicate entry '0978' for key 'wpwl_stvc_validatecertify.codigo' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `curso`, `fecha`, `codigo`) VALUES ('Muhammad Fahad Waheed', 'Mansol Hab School Of Skills Development', 'First Aid', '2024-07-18', '0978') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[08-Aug-2024 10:03:28 UTC] WordPress database error Duplicate entry '0628' for key 'wpwl_stvc_validatecertify.codigo' for query INSERT INTO `wpwl_stvc_validatecertify` (`nombre`, `apellido`, `curso`, `fecha`, `codigo`) VALUES ('Azam Ali', 'Mansol Hab School Of Skills Development', 'Hole Watcher', '2024-07-20', '0628') made by do_action('validatecertify_page_new_certificates_stvc'), WP_Hook->do_action, WP_Hook->apply_filters, stvc_certificado_nuevo
+[20-Aug-2024 08:58:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2315
+[20-Aug-2024 09:01:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2315
+[20-Aug-2024 09:01:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2315
+[20-Aug-2024 09:02:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 45056 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2344
+[20-Aug-2024 09:06:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2315
+[20-Aug-2024 10:19:28 UTC] WordPress database error Table 'mansolsh_wp288.segwitz_course_certificates' doesn't exist for query SELECT * FROM segwitz_course_certificates made by do_action('toplevel_page_certificate-codes'), WP_Hook->do_action, WP_Hook->apply_filters, course_certificate_admin_certificate_ui
+[20-Aug-2024 10:19:28 UTC] PHP Warning:  Undefined array key "pg" in /home/mansolsh/public_html/wp-content/plugins/certificate-verification/admin/settings-page.php on line 54
+[21-Aug-2024 09:17:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2229
+[21-Aug-2024 09:18:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/controls/base-multiple.php on line 61
+[21-Aug-2024 09:23:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/core/files/css/base.php on line 926
+[21-Aug-2024 09:24:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2229
+[21-Aug-2024 09:29:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2231
+[21-Aug-2024 09:31:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/controls/base-multiple.php on line 61
+[21-Aug-2024 09:32:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2231
+[21-Aug-2024 09:37:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2231
+[21-Aug-2024 09:37:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/core/files/css/base.php on line 926
+[21-Aug-2024 09:38:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/widget-base.php on line 198
+[21-Aug-2024 09:38:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/controls/slider.php on line 50
+[21-Aug-2024 09:41:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 822
+[21-Aug-2024 09:41:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 866
+[21-Aug-2024 09:42:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/controls/groups/base.php on line 513
+[21-Aug-2024 09:43:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 820
+[21-Aug-2024 09:44:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 875
+[21-Aug-2024 09:45:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 822
+[21-Aug-2024 09:46:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 813
+[21-Aug-2024 09:48:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 875
+[21-Aug-2024 09:49:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 875
+[21-Aug-2024 09:49:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 875
+[21-Aug-2024 10:00:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2231
+[21-Aug-2024 10:05:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/controls/base-multiple.php on line 61
+[21-Aug-2024 10:10:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 98304 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 1278
+[21-Aug-2024 10:10:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 98304 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 1278
+[21-Aug-2024 10:11:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/widget-base.php on line 198
+[21-Aug-2024 10:11:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/widget-base.php on line 198
+[21-Aug-2024 10:12:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2315
+[21-Aug-2024 10:12:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-includes/class-wpdb.php on line 2344
+[21-Aug-2024 10:12:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-includes/taxonomy.php on line 3826
+[21-Aug-2024 10:53:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 693
+[21-Aug-2024 10:53:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 693
+[21-Aug-2024 10:53:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 36864 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 693
+[21-Aug-2024 10:53:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 813
+[21-Aug-2024 10:54:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/widget-base.php on line 198
+[21-Aug-2024 10:54:14 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/widget-base.php on line 198
+[21-Aug-2024 10:56:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 693
+[21-Aug-2024 10:56:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 2415
+[21-Aug-2024 10:57:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 693
+[21-Aug-2024 10:58:00 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 822
+[21-Aug-2024 11:32:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 32768 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/conditions.php on line 1
+[21-Aug-2024 11:32:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 1307
+[21-Aug-2024 12:59:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 1233
+[21-Aug-2024 13:00:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 820
+[21-Aug-2024 13:00:14 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/managers/controls.php on line 844
+[21-Aug-2024 13:00:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/controls/groups/base.php on line 513
+[21-Aug-2024 13:02:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 40960 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/widget-base.php on line 198
+[21-Aug-2024 13:03:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/mansolsh/public_html/wp-content/plugins/elementor/includes/base/controls-stack.php on line 693
+[22-Aug-2024 05:17:03 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:17:05 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:17:59 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:18:24 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:18:27 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:19:11 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:19:14 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:19:19 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:29:34 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:29:42 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:31:37 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:33:22 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:33:25 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:34:09 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:35:30 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:36:48 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:38:49 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:39:50 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:41:51 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:43:55 UTC] PHP Notice:  Function wp_enqueue_style was called <strong>incorrectly</strong>. Scripts and styles should not be registered or enqueued until the <code>wp_enqueue_scripts</code>, <code>admin_enqueue_scripts</code>, or <code>login_enqueue_scripts</code> hooks. This notice was triggered by the <code>validatecertify-styles</code> handle. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 3.3.0.) in /home/mansolsh/public_html/wp-includes/functions.php on line 6085
+[22-Aug-2024 05:43:55 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:45:53 UTC] PHP Notice:  Function wp_enqueue_style was called <strong>incorrectly</strong>. Scripts and styles should not be registered or enqueued until the <code>wp_enqueue_scripts</code>, <code>admin_enqueue_scripts</code>, or <code>login_enqueue_scripts</code> hooks. This notice was triggered by the <code>validatecertify-styles</code> handle. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 3.3.0.) in /home/mansolsh/public_html/wp-includes/functions.php on line 6085
+[22-Aug-2024 05:45:53 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:47:54 UTC] PHP Notice:  Function wp_enqueue_style was called <strong>incorrectly</strong>. Scripts and styles should not be registered or enqueued until the <code>wp_enqueue_scripts</code>, <code>admin_enqueue_scripts</code>, or <code>login_enqueue_scripts</code> hooks. This notice was triggered by the <code>validatecertify-styles</code> handle. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 3.3.0.) in /home/mansolsh/public_html/wp-includes/functions.php on line 6085
+[22-Aug-2024 05:47:54 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 05:48:56 UTC] PHP Notice:  Function wp_enqueue_style was called <strong>incorrectly</strong>. Scripts and styles should not be registered or enqueued until the <code>wp_enqueue_scripts</code>, <code>admin_enqueue_scripts</code>, or <code>login_enqueue_scripts</code> hooks. This notice was triggered by the <code>validatecertify-styles</code> handle. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 3.3.0.) in /home/mansolsh/public_html/wp-includes/functions.php on line 6085
+[22-Aug-2024 05:48:56 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 06:03:11 UTC] PHP Fatal error:  Uncaught Error: Class "CarouselSlider\Supports\Validate" not found in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php:60
+Stack trace:
+#0 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(180): CarouselSlider\Frontend\StructuredData::init()
+#1 /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Plugin.php(114): CarouselSlider\Plugin->frontend_includes()
+#2 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): CarouselSlider\Plugin->includes('')
+#3 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#4 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /home/mansolsh/public_html/wp-settings.php(556): do_action('plugins_loaded')
+#6 /home/mansolsh/public_html/wp-config.php(97): require_once('/home/mansolsh/...')
+#7 /home/mansolsh/public_html/wp-load.php(50): require_once('/home/mansolsh/...')
+#8 /home/mansolsh/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mansolsh/...')
+#9 {main}
+  thrown in /home/mansolsh/public_html/wp-content/plugins/carousel-slider/includes/Frontend/StructuredData.php on line 60
+[22-Aug-2024 09:18:20 UTC] PHP Notice:  Function wp_enqueue_style was called <strong>incorrectly</strong>. Scripts and styles should not be registered or enqueued until the <code>wp_enqueue_scripts</code>, <code>admin_enqueue_scripts</code>, or <code>login_enqueue_scripts</code> hooks. This notice was triggered by the <code>validatecertify-styles</code> handle. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 3.3.0.) in /home/mansolsh/public_html/wp-includes/functions.php on line 6085
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 74
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $post_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 238
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 238
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 433
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 500
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 588
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $multi_key declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/database.php on line 698
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $item_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/class-fw-db-options-model.php on line 245
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/class-fw-db-options-model.php on line 245
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $option_id declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/core/extends/class-fw-extension.php on line 387
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $multi_key declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/core/extends/class-fw-extension.php on line 410
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $full declared before required parameter $zip_path is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/extensions/backups/includes/module/tasks/class--fw-ext-backups-module-tasks.php on line 985
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  version_compare(): Passing null to parameter #2 ($version2) of type string is deprecated in /home/mansolsh/public_html/wp-content/plugins/elementor/core/experiments/manager.php on line 173
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $multikey declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/class-fw-request.php on line 35
+[22-Aug-2024 09:18:21 UTC] PHP Deprecated:  Optional parameter $set_value declared before required parameter $value is implicitly treated as a required parameter in /home/mansolsh/public_html/wp-content/plugins/rt-demo-importer/unyson/framework/helpers/class-fw-request.php on line 35
+[31-Aug-2024 05:43:16 UTC] PHP Fatal error:  Uncaught Error: Class 'RT_Widget_Fields' not found in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php:155
+Stack trace:
+#0 /home/mansolsh/public_html/wp-includes/class-wp-widget.php(535): TechkitTheme_About_Widget->form(Array)
+#1 /home/mansolsh/public_html/wp-admin/includes/widgets.php(276): WP_Widget->form_callback(Array)
+#2 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1148): wp_widget_control(Array, Array)
+#3 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1096): WP_Customize_Widgets->get_widget_control(Array)
+#4 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(714): WP_Customize_Widgets->get_available_widgets()
+#5 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): WP_Customize_Widgets->enqueue_scripts('')
+#6 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#7 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#8 /h in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php on line 155
+[31-Aug-2024 05:43:27 UTC] PHP Fatal error:  Uncaught Error: Class 'RT_Widget_Fields' not found in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php:155
+Stack trace:
+#0 /home/mansolsh/public_html/wp-includes/class-wp-widget.php(535): TechkitTheme_About_Widget->form(Array)
+#1 /home/mansolsh/public_html/wp-admin/includes/widgets.php(276): WP_Widget->form_callback(Array)
+#2 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1148): wp_widget_control(Array, Array)
+#3 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1096): WP_Customize_Widgets->get_widget_control(Array)
+#4 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(714): WP_Customize_Widgets->get_available_widgets()
+#5 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): WP_Customize_Widgets->enqueue_scripts('')
+#6 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#7 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#8 /h in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php on line 155
+[31-Aug-2024 05:46:08 UTC] PHP Fatal error:  Uncaught Error: Class 'RT_Widget_Fields' not found in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php:155
+Stack trace:
+#0 /home/mansolsh/public_html/wp-includes/class-wp-widget.php(535): TechkitTheme_About_Widget->form(Array)
+#1 /home/mansolsh/public_html/wp-admin/includes/widgets.php(276): WP_Widget->form_callback(Array)
+#2 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1148): wp_widget_control(Array, Array)
+#3 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1096): WP_Customize_Widgets->get_widget_control(Array)
+#4 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(714): WP_Customize_Widgets->get_available_widgets()
+#5 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): WP_Customize_Widgets->enqueue_scripts('')
+#6 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#7 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#8 /h in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php on line 155
+[31-Aug-2024 05:46:58 UTC] PHP Fatal error:  Uncaught Error: Class 'RT_Widget_Fields' not found in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php:155
+Stack trace:
+#0 /home/mansolsh/public_html/wp-includes/class-wp-widget.php(535): TechkitTheme_About_Widget->form(Array)
+#1 /home/mansolsh/public_html/wp-admin/includes/widgets.php(276): WP_Widget->form_callback(Array)
+#2 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1148): wp_widget_control(Array, Array)
+#3 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(1096): WP_Customize_Widgets->get_widget_control(Array)
+#4 /home/mansolsh/public_html/wp-includes/class-wp-customize-widgets.php(714): WP_Customize_Widgets->get_available_widgets()
+#5 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(324): WP_Customize_Widgets->enqueue_scripts('')
+#6 /home/mansolsh/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#7 /home/mansolsh/public_html/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#8 /h in /home/mansolsh/public_html/wp-content/plugins/techkit-core/widget/about-widget.php on line 155
